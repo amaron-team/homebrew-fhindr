@@ -4,8 +4,8 @@ cask "fhindr" do
   version "1.6.1"
 
   # Build sha's arm64 and normal dmg
-  sha256 arm:   "8e86dd12016095cc0eadb88ff1fefb2e41291d2461786cb6f418fab633b4790b",
-         intel: "5f6558a3e56e70bddda0cef15ae4b8853f37c21bb08e845a19c9f6df14ba9747"
+  sha256 arm:   "a461431f27fa386ba23ec4b9ce64ac58e1e26a3dbc6e0eb4ab9c5ed64d474f25",
+         intel: "0102803bb9741171c426a468854c2e210723967ce6adaa980bb36dfaed348c11"
 
   url "https://github.com/amaron-team/fhindr/releases/download/#{version}/Fhindr-#{version}#{arch}.dmg"
   name "Fhindr"
