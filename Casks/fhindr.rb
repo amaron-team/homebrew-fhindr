@@ -1,7 +1,7 @@
 cask "fhindr" do
   arch arm: "-arm64", intel: ""
 
-  version "1.6.1"
+  version "1.6.2"
 
   # Build sha's arm64 and normal dmg
   sha256 arm:   "a461431f27fa386ba23ec4b9ce64ac58e1e26a3dbc6e0eb4ab9c5ed64d474f25",
